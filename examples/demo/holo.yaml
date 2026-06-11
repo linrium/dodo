@@ -1,0 +1,14 @@
+defaults:
+  model: ollama/gemma4   # local + free; or anthropic/claude-fable-5, openai/gpt-4o, mock
+  budget_per_build: 5
+
+rules:
+  summarize:
+    map: transcripts/*.md
+    prompt: prompts/summarize.md
+    out: build/summaries/{name}.md
+
+  themes:
+    in: [build/summaries/*.md]
+    prompt: prompts/themes.md
+    out: build/themes.md

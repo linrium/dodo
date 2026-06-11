@@ -1,0 +1,13 @@
+{
+  "name": "@holo/cli",
+  "version": "0.0.1",
+  "type": "module",
+  "bin": {
+    "holo": "./src/index.ts"
+  },
+  "dependencies": {
+    "@holo/engine": "workspace:*",
+    "commander": "^12",
+    "picocolors": "^1"
+  }
+}

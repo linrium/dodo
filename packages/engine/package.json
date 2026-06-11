@@ -1,0 +1,18 @@
+{
+  "name": "@holo/engine",
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.82",
+    "@ai-sdk/openai": "^3.0.69",
+    "@libsql/client": "^0.15",
+    "ai": "^6",
+    "ai-sdk-ollama": "^3.8.7",
+    "drizzle-orm": "^0.45.2",
+    "yaml": "^2",
+    "zod": "^3"
+  }
+}
